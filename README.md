@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="mailto:davide.costa2@studbocconi.it"><img src="https://img.shields.io/badge/Email-davide.costa2%40studbocconi.it-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="www.linkedin.com/in/davide-costa-023"><img src="https://img.shields.io/badge/LinkedIn-Davide%20Costa-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="www.linkedin.com/in/davide-costa023"><img src="https://img.shields.io/badge/LinkedIn-Davide%20Costa-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
 ---
